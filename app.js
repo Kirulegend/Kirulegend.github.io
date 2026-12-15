@@ -101,7 +101,7 @@ async function loadPortfolioData() {
 
     if (!loadedData) {
         try {
-            const res = await fetch('data/portfolio.json');
+            const res = await fetch('data/portfolio.json', { cache: 'no-store' });
             if (res.ok) {
                 loadedData = await res.json();
             }
