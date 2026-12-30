@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">PC Horror Game</title>
+  <desc id="desc">Project image coming soon</desc>
+  <rect width="960" height="540" fill="#292929"/>
+  <rect x="32" y="32" width="896" height="476" rx="12" fill="none" stroke="#535353"/>
+  <text x="480" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff">PC HORROR GAME</text>
+  <text x="480" y="305" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#bcbcbc">Project image coming soon</text>
+</svg>

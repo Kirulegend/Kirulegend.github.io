@@ -285,7 +285,7 @@ img, video {
 
 .hero-layout {
     display: grid;
-    grid-template-columns: 1.3fr 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 56px;
     align-items: start;
 }
@@ -448,8 +448,21 @@ img, video {
 
 .social-link-item svg, .social-pill svg {
     color: #ffffff;
-    fill: currentColor;
+    fill: none;
     flex-shrink: 0;
+}
+
+.social-icon-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+}
+
+.social-link-item:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
 }
 
 .social-link-item:hover, .social-pill:hover {

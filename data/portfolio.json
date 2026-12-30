@@ -43,6 +43,14 @@
         "category": "Programming"
       },
       {
+        "name": "Java",
+        "category": "Programming"
+      },
+      {
+        "name": "Python",
+        "category": "Programming"
+      },
+      {
         "name": "UI Design",
         "category": "Design"
       },
@@ -115,6 +123,14 @@
     ]
   },
   "projects": [
+    {
+      "id": "proj-18",
+      "title": "PC Horror Game (Working Title)",
+      "category": "Programming",
+      "tags": ["PC", "Horror", "In Development"],
+      "image": "assets/horror-game.png",
+      "description": "First-person horror prototype featuring item inspection, collectible documents, inventory, mission tracking, zombie pursuit, and checkpoint respawning."
+    },
     {
       "id": "proj-1",
       "title": "#REview (BYOG Submission)",
@@ -302,7 +318,7 @@
       ],
       "image": "_assets/media/da3e39e0b7d1ec870ad5919ef479ca51.png",
       "link": "https://itiskiruhere.itch.io/ui",
-      "description": "Interactive UI showcase demonstrating game menus, shopping kiosks, dialogue systems, inventory screens, and HUD layouts."
+      "description": "First-person puzzle adventure with a controllable companion drone, inspectable items, inventory, and interconnected environmental puzzles."
     },
     {
       "id": "proj-15",
@@ -334,7 +350,7 @@
     },
     {
       "id": "proj-17",
-      "title": "Cubios",
+      "title": "Cubies",
       "category": "Programming",
       "tags": [
         "Personal Project",
@@ -344,7 +360,7 @@
       ],
       "image": "_assets/media/f24b58981f34520360637dbb01ce55ad.png",
       "link": "https://itiskiruhere.itch.io/cubies",
-      "description": "Vibrant voxel puzzle game featuring cube sliding mechanics, level editor, and procedural difficulty curves."
+      "description": "A 3D memory puzzle: study the missing cubes, then recreate the pattern by removing cubes from the restored shape. Includes escalating difficulty, undo, themes, and leaderboards."
     }
   ],
   "artworks": [
@@ -673,6 +689,137 @@
   ],
   "caseStudies": [
     {
+      "id": "case-17",
+      "title": "PC Horror Game (Working Title)",
+      "overview": "An in-development first-person horror prototype for PC, focused on exploration, inspecting objects and documents, tracking objectives, and surviving a pursuing zombie.",
+      "role": "Gameplay Programmer",
+      "engine": "Unity Engine (URP)",
+      "teamSize": "Not specified",
+      "tools": "Unity C#, Input System, AI Navigation, Unity UI, TextMeshPro",
+      "image": "assets/horror-game.png",
+      "sections": [
+        {
+          "title": "1. First-Person Movement & Peeking",
+          "content": "Implemented CharacterController movement, sprinting, jumping, and keyboard/mouse or gamepad look input. Spine lean and camera motion support peeking, while control locks coordinate exploration with inspection, inventory, and death states."
+        },
+        {
+          "title": "2. Scanning, Inspection & Documents",
+          "content": "Used raycasts to detect scannable objects and toggle their hover outlines. Inspection transitions change the crosshair layout, while contextual prompts expose Inspect, Take, and Read actions using the current input bindings. Documents support switching between preview and reading views."
+        },
+        {
+          "title": "3. Inventory & Item Presentation",
+          "content": "Built an inventory that stores collected item descriptions, icons, quantities, document sprites, and preview data. Selection events update the active item, while pickup and drop actions connect inventory entries to objects in the world."
+        },
+        {
+          "title": "4. Objectives & Zombie Pursuit",
+          "content": "Implemented event-based mission start and completion states, with trigger-driven completion and mission UI. A NavMeshAgent zombie periodically updates its destination to follow the player, with configurable repath timing and stopping distance."
+        },
+        {
+          "title": "5. Death & Checkpoint Recovery",
+          "content": "Stored the latest checkpoint position and rotation during the session. Player death triggers a delayed panel fade, and Continue respawns the player at that checkpoint. A blinking indicator confirms checkpoint activation."
+        }
+      ]
+    },
+    {
+      "id": "case-16",
+      "title": "Cubies (3D Memory Puzzle)",
+      "overview": "A 3D memory puzzle where players study a shape with missing cubes, then remove the matching cubes from a restored shape. Explicit game phases coordinate the timed preview, player turn, validation, and round results.",
+      "role": "Programming, Art & Design",
+      "engine": "Unity Engine",
+      "teamSize": "Not specified",
+      "tools": "Unity C#, Unity UI, TextMeshPro, Firebase Realtime Database, Google Mobile Ads",
+      "link": "https://itiskiruhere.itch.io/cubies",
+      "image": "_assets/media/f24b58981f34520360637dbb01ce55ad.png",
+      "sections": [
+        {
+          "title": "1. Memory Round State Machine",
+          "content": "Separated the game into question, transition, player-turn, result-checking, success, and game-over phases. Each round selects missing cubes at random and shows the incomplete shape during a timed preview before restoring it for player input."
+        },
+        {
+          "title": "2. Selection, Undo & Validation",
+          "content": "Handled pointer-based cube selection with animated removal and restoration. A stack records removed cubes for undo, reset restores the player's selections, and validation compares the selected cubes against the round's target pattern."
+        },
+        {
+          "title": "3. Difficulty & Presentation",
+          "content": "Increased the number of missing cubes across levels and configured a switch from a 3x3 shape to a 4x4 shape at level 25. Scores scale with the level and correct cube count. Color themes, entrance animations, pop effects, and success or failure feedback support the round flow."
+        },
+        {
+          "title": "4. Progress, Leaderboards & Revives",
+          "content": "Persisted high scores, highest level, theme selection, tutorial completion, and preferences through JSON or PlayerPrefs depending on platform. Implemented Firebase leaderboard integration and rewarded-ad revives with a per-run limit. The WebGL save path also connects to a YouTube Playables SDK bridge."
+        }
+      ]
+    },
+    {
+      "id": "case-15",
+      "title": "2048 Bakers Edition",
+      "overview": "A bakery-themed take on 2048 combining a four-by-four merge board with dessert progression, customer orders, collectible coins, boosts, and unlockable themes.",
+      "role": "Programming, Art & Design",
+      "engine": "Unity Engine",
+      "teamSize": "Not specified",
+      "tools": "Unity C#, Input System, TextMeshPro, Firebase Realtime Database",
+      "link": "https://itiskiruhere.itch.io/2048-bakers-edition",
+      "image": "_assets/media/716bd762b3dad606ba1a29b0e383677e.png",
+      "sections": [
+        {
+          "title": "1. Grid Movement & Merge Rules",
+          "content": "Implemented directional tile traversal on a four-by-four grid, with a per-turn merge map preventing the same destination from merging twice. Successful moves update the score and spawn new tiles, while a prewarmed tile pool reuses tile objects."
+        },
+        {
+          "title": "2. Dessert Progression & Orders",
+          "content": "Mapped tile values to dessert tiers through a ScriptableObject progression config. The game tracks customer orders and completed deliveries alongside the score, giving the merge loop a bakery-specific progression system."
+        },
+        {
+          "title": "3. Boosts & Shop",
+          "content": "Built a coin-based shop for Bake, Remove, Undo, and Clear boosts. Store configuration controls purchases, inventory tracks available quantities, and targeted boosts use a dedicated input state so selecting a tile does not also move the board."
+        },
+        {
+          "title": "4. Input, Themes & Feedback",
+          "content": "Supported keyboard movement and pointer swipes through Unity's Input System. Theme data supplies unlock prices, icons, and environment prefabs, while player settings control music, particles, and number visibility. Shop buttons use animated purchase feedback."
+        },
+        {
+          "title": "5. Persistence & Leaderboards",
+          "content": "Saved high scores, coins, boost inventory, theme unlocks, and preferences as local JSON. Maintained a local top-ten score list and implemented score submission and retrieval through Firebase Realtime Database requests."
+        }
+      ]
+    },
+    {
+      "id": "case-14",
+      "title": "UI (Unwanted Internship)",
+      "overview": "A first-person puzzle adventure built around exploring interactive environments, collecting clues, and solving interconnected puzzles with a companion drone. I worked on programming, 3D art, and texturing.",
+      "role": "Programmer, 3D Artist & Texture Artist",
+      "engine": "Unity Engine (URP)",
+      "teamSize": "6 credited contributors",
+      "tools": "Unity C#, Input System, Unity UI, TextMeshPro",
+      "link": "https://itiskiruhere.itch.io/ui",
+      "image": "_assets/media/da3e39e0b7d1ec870ad5919ef479ca51.png",
+      "sections": [
+        {
+          "title": "1. First-Person Interaction",
+          "content": "Built raycast-based interactions through a shared IInteractable interface, with held items, camera control, and movement restrictions while operating puzzles or opening UI. Context-sensitive HUD prompts indicate when players can interact, inspect, or return to exploration."
+        },
+        {
+          "title": "2. Inventory & Item Inspection",
+          "content": "Defined objects and notes as ScriptableObject item data containing IDs, descriptions, icons, and inspection prefabs. Inventory events drive item updates, while the inspection view supports mouse-drag rotation and scroll zoom. Item IDs connect collected objects to puzzle requirements, including the photo scanner."
+        },
+        {
+          "title": "3. Companion Drone",
+          "content": "Implemented a drone that follows the player and switches into direct flight control with camera transitions. Drone terminals gate control access, while parking, recall, object analysis, and data-transfer states coordinate its interactions with the environment. A separate chat interface presents scripted dialogue."
+        },
+        {
+          "title": "4. Environmental Puzzle Systems",
+          "content": "Implemented dedicated systems for wire connections, color mixing, CCTV alignment, sliding tiles, dial locks, and photo scanning. Puzzles validate player input and required items, then trigger feedback, door movement, or completion events to connect puzzle solutions with world progression."
+        },
+        {
+          "title": "5. World-Space UI & Menus",
+          "content": "Connected world-space buttons and sliders through EventSystem pointer handling. Built an elevator-style main menu with animated doors, credits, and an intro sequence, alongside pause controls, volume adjustment, feedback banners, and HUD visibility rules for exploration, inspection, and drone control."
+        },
+        {
+          "title": "6. Sequenced Progression & Ending",
+          "content": "Coordinated emergency lighting, speaker audio, and wire-box completion through a sequence manager. The ending system combines scripted dialogue, typewriter text, and a distortion sequence to close the experience."
+        }
+      ]
+    },
+    {
       "id": "case-1",
       "title": "Word Guessing / Riddle Game",
       "overview": "This project involved programming a complete Word Guessing/Riddle Game for Unity, centered around a visual, drag-and-drop input system with Wordle-like feedback logic.",
@@ -931,6 +1078,14 @@
     }
   ],
   "showcase": [
+    {
+      "id": "showcase-27",
+      "title": "New UI",
+      "videoUrl": "_assets/video/NewUI.mp4",
+      "tags": [
+        "UI"
+      ]
+    },
     {
       "id": "showcase-1",
       "title": "Food Sim",
