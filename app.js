@@ -114,9 +114,36 @@ function renderAbout(about) {
     const skillsList = document.getElementById('about-skills-list');
     const socialList = document.getElementById('about-social-list');
 
-    if (roleEl) roleEl.textContent = about.role || 'Gameplay Programmer';
+    if (roleEl) roleEl.textContent = about.role || 'Unity Gameplay Programmer | C# Developer';
     if (nameEl) nameEl.textContent = about.name || 'Kiranmouli';
     if (bioEl) bioEl.textContent = about.bio || '';
+    const achievementsList = document.getElementById('about-achievements-list');
+    if (achievementsList && about.achievements) {
+        achievementsList.innerHTML = about.achievements.map(achievement => `
+            <article class="achievement-card">
+                <h3 class="achievement-title">${escapeHtml(achievement.title)}</h3>
+                <p class="achievement-project">${escapeHtml(achievement.project)}</p>
+                <p>${escapeHtml(achievement.contribution)}</p>
+            </article>
+        `).join('');
+    }
+    const experienceList = document.getElementById('about-experience-list');
+    const experienceBlock = document.getElementById('about-experience-block');
+    if (experienceList && experienceBlock) {
+        const experience = about.experience || [];
+        experienceBlock.hidden = experience.length === 0;
+        experienceList.innerHTML = experience.map(job => `
+            <article class="experience-card">
+                <div class="experience-heading">
+                    <h3>${escapeHtml(job.company)}</h3>
+                    <span class="experience-dates">${escapeHtml(job.dates)}</span>
+                </div>
+                <p class="experience-role">${escapeHtml(job.role)} · ${escapeHtml(job.type)}</p>
+                ${job.project && job.projectUrl ? `<a class="experience-project-link" href="${escapeHtml(job.projectUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(job.project)} ↗</a>` : ''}
+                ${(job.contributions || []).length ? `<ul class="experience-contributions">${job.contributions.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>` : ''}
+            </article>
+        `).join('');
+    }
 
     // Skills with Button/Bar Pill styling
     if (skillsList && about.skills) {

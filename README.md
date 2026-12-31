@@ -1,7 +1,9 @@
 <div align="center">
 
 # 🎮 Kiranmouli (It'sKiruHere)
-### Gameplay Programmer • Game Developer • 3D Artist
+### Unity Gameplay Programmer | C# Developer
+
+**IGDC 2025 Student GOTY Winner — Esc Sim** · Programmer & 2D / 3D Artist
 
 [![Live Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-kirulegend.github.io-00f2fe?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kirulegend.github.io)
 [![Download Resume](https://img.shields.io/badge/📄_Resume-Download_PDF-4facfe?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://kirulegend.github.io/assets/resume.pdf)
@@ -21,7 +23,7 @@
 
 ## 👨‍💻 About Me
 
-Aspiring Game Developer building skills across the full game development pipeline. My core focus is **C# programming in Unity**, alongside foundational knowledge in **C++, Java, and Unreal Blueprint scripting**. 
+I build **gameplay systems in Unity and C#**, including state machines, interactive puzzles, inventory, and enemy navigation. My projects include object pooling and performance optimization. I also work with Java and Python and have foundational knowledge of C++ and Unreal Blueprints.
 
 I combine technical gameplay programming with hands-on creative expertise in **3D Modeling, Texturing, UV Unwrapping, and UI Design** to produce complete, engaging, and performance-optimized game experiences.
 

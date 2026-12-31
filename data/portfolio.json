@@ -29,15 +29,77 @@
   "about": {
     "name": "Kiranmouli",
     "handle": "It'sKiruHere",
-    "role": "Gameplay Programmer",
+    "role": "Unity Gameplay Programmer | C# Developer",
     "avatar": "_assets/media/c1a3e4af32ca16b923de3a0435cfee7f.png",
     "characterArt": "_assets/media/c1a3e4af32ca16b923de3a0435cfee7f.png",
-    "bio": "I'm an aspiring Game Developer currently building my skills across the development pipeline. My core focus is C# programming in Unity. I also have foundational knowledge in C++, Java, & Unreal Blueprint scripting. I combine these programming skills with my creative work as 3D Artist, Texturing, UV unwrap and UI Designer to make complete, engaging projects with Optimized workflow.",
+    "bio": "I build gameplay systems in Unity and C#, from state machines and interactive puzzles to inventory, enemy navigation, and player controls. My projects include object pooling and performance optimization, supported by hands-on experience in 3D modeling, texturing, UV mapping, and UI design. I also work with Java and Python and have foundational knowledge of C++ and Unreal Blueprints.",
+    "achievements": [
+      {
+        "title": "IGDC 2025 Student GOTY Winner",
+        "project": "Esc Sim",
+        "contribution": "Programmer & 2D / 3D Artist — puzzle systems, optimized models, materials, and UI."
+      },
+      {
+        "title": "IGDC 2025 Nominee — Indie & Upcoming PC GOTY",
+        "project": "Orbital Outbreak",
+        "contribution": "Developed multiple enemy AI systems, created mobile-optimized 3D models with UVs, and designed economy-driven levels."
+      },
+      {
+        "title": "IGDC 2024 Indie 40",
+        "project": "InFocus Co-op",
+        "contribution": "Produced semi-realistic character textures and over 150 models with UVs, alongside level prototyping and rapid iteration."
+      }
+    ],
+    "experience": [
+      {
+        "company": "Uncaptured Co",
+        "role": "Programmer / Designer",
+        "type": "Internship, then Full-time",
+        "dates": "Apr–Jul 2026 (Internship) · Aug 2026–Jan 2027 (Full-time)",
+        "project": "Boda Rush",
+        "projectUrl": "https://play.google.com/store/apps/details?id=com.uncaptured.bodarush&hl=en_IN",
+        "contributions": ["Contributed programming and design to Boda Rush."]
+      },
+      {
+        "company": "SR Edu Technologies",
+        "role": "Programmer / Designer",
+        "type": "Internship",
+        "dates": "Mar–May 2026",
+        "project": "EngSnap",
+        "projectUrl": "https://play.google.com/store/apps/details?id=com.SrEdu.Engsnap&hl=en_IN",
+        "contributions": ["Contributed programming and design to EngSnap."]
+      },
+      {
+        "company": "Kyodai Gameworks",
+        "role": "Programmer / 3D Artist / Level Designer",
+        "type": "Internship",
+        "dates": "Jun–Nov 2025",
+        "project": "Orbital Outbreak",
+        "projectUrl": "https://play.google.com/store/apps/details?id=com.orbital.kyodaigameworks&hl=en_IN",
+        "contributions": [
+          "Implemented enemy state machines for patrol, alert, chase, attack, and flee behaviors, with configurable parameters for different enemy archetypes.",
+          "Used projectile object pooling and lightweight physics checks to reduce allocations and improve mobile performance.",
+          "Created mobile-optimized 3D models with UVs and designed economy-driven levels."
+        ]
+      },
+      {
+        "company": "Rahas Interactive",
+        "role": "3D Artist / Environment Artist",
+        "type": "Part-time",
+        "dates": "Dec 2023–Aug 2024",
+        "contributions": []
+      }
+    ],
     "skills": [
       {
         "name": "Unity C#",
         "category": "Programming"
       },
+      { "name": "State Machines", "category": "Programming" },
+      { "name": "Object Pooling", "category": "Programming" },
+      { "name": "AI Navigation", "category": "Programming" },
+      { "name": "Git", "category": "Tools" },
+      { "name": "Performance Optimization", "category": "Programming" },
       {
         "name": "Unreal Blueprints / C++",
         "category": "Programming"
